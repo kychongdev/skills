@@ -17,11 +17,14 @@ skills/
 ├── golang/
 │   ├── golang-testing/SKILL.md
 │   └── ... (46 golang-* skills)
-└── react/
-    ├── vercel-composition-patterns/SKILL.md
-    ├── vercel-react-best-practices/SKILL.md
-    ├── vercel-react-native-skills/SKILL.md
-    └── vercel-react-view-transitions/SKILL.md
+├── react/
+│   ├── vercel-composition-patterns/SKILL.md
+│   ├── vercel-react-best-practices/SKILL.md
+│   ├── vercel-react-native-skills/SKILL.md
+│   └── vercel-react-view-transitions/SKILL.md
+└── vue/
+    ├── vue-best-practices/SKILL.md
+    └── ... (8 skills)
 ```
 
 ## Install
@@ -83,3 +86,4 @@ npx skills add ./skills/react --list
 - `skills/global/grill-me` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (`grill-me` and `grilling` merged into one skill). MIT License, see the skill's `LICENSE` file.
 - `skills/react/vercel-*` are copied unchanged from [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (`composition-patterns`, `react-best-practices`, `react-native-skills`, `react-view-transitions`). MIT License, as declared in each `SKILL.md`.
 - `skills/golang/golang-*` are copied unchanged from [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) (all 46 skills). MIT License, see `skills/golang/LICENSE`.
+- `skills/vue/*` are copied unchanged from [vuejs-ai/skills](https://github.com/vuejs-ai/skills) (all 8 skills). MIT License, see `skills/vue/LICENSE`.
