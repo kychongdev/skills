@@ -8,6 +8,7 @@ My curated agent skills, installed with [`npx skills`](https://github.com/vercel
 | --- | --- | --- |
 | `global` | `commit-messages` | Own |
 | | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills), with `grill-me` and `grilling` merged into one skill |
+| | `grill-with-docs` | [mattpocock/skills](https://github.com/mattpocock/skills), with `grill-with-docs`, `grilling` and `domain-modeling` merged into one skill |
 | `golang` | All 46 `golang-*` skills | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) |
 | `react` | `vercel-composition-patterns`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-react-view-transitions` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `vue` | All 8 skills | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) |
