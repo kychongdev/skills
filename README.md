@@ -15,8 +15,6 @@ skills/
 │   ├── commit-messages/SKILL.md
 │   └── grill-me/SKILL.md
 └── react/
-    ├── react-components/SKILL.md
-    ├── react-testing/SKILL.md
     ├── vercel-composition-patterns/SKILL.md
     ├── vercel-react-best-practices/SKILL.md
     ├── vercel-react-native-skills/SKILL.md
