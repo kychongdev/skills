@@ -12,7 +12,8 @@ Skills are grouped into folders:
 ```
 skills/
 ├── global/
-│   └── commit-messages/SKILL.md
+│   ├── commit-messages/SKILL.md
+│   └── grill-me/SKILL.md
 └── react/
     ├── react-components/SKILL.md
     └── react-testing/SKILL.md
@@ -71,3 +72,7 @@ Check that the CLI finds it:
 ```bash
 npx skills add ./skills/react --list
 ```
+
+## Credits
+
+- `skills/global/grill-me` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (`grill-me` and `grilling` merged into one skill). MIT License, see the skill's `LICENSE` file.
