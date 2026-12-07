@@ -16,7 +16,11 @@ skills/
 │   └── grill-me/SKILL.md
 └── react/
     ├── react-components/SKILL.md
-    └── react-testing/SKILL.md
+    ├── react-testing/SKILL.md
+    ├── vercel-composition-patterns/SKILL.md
+    ├── vercel-react-best-practices/SKILL.md
+    ├── vercel-react-native-skills/SKILL.md
+    └── vercel-react-view-transitions/SKILL.md
 ```
 
 ## Install
@@ -46,8 +50,8 @@ npx skills add kychongdev/skills --list
 # Choose interactively
 npx skills add kychongdev/skills
 
-# Or by name pattern
-npx skills add kychongdev/skills --skill 'react-*'
+# Or by name pattern (here: every skill whose name contains "react")
+npx skills add kychongdev/skills --skill '*react*'
 ```
 
 Add `-a claude-code` (or another agent name) to any command to skip the agent prompt.
@@ -64,7 +68,7 @@ Add `-a claude-code` (or another agent name) to any command to skip the agent pr
    ---
    ```
 
-3. **Skill names must be unique across the whole repo.** The CLI installs by `name`, not by folder, so two skills called `testing` would overwrite each other. Prefix framework skills with the folder name (`react-forms`, `python-testing`); this also makes `--skill 'react-*'` work.
+3. **Skill names must be unique across the whole repo.** The CLI installs by `name`, not by folder, so two skills called `testing` would overwrite each other. Prefix framework skills with the folder name (`react-forms`, `python-testing`); this also makes `--skill 'react-*'` work. Skills copied from other repos keep their upstream `name` (e.g. `vercel-react-best-practices`) so they are easy to compare with the source.
 4. The folder name should match `name`.
 
 Check that the CLI finds it:
@@ -76,3 +80,4 @@ npx skills add ./skills/react --list
 ## Credits
 
 - `skills/global/grill-me` is adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (`grill-me` and `grilling` merged into one skill). MIT License, see the skill's `LICENSE` file.
+- `skills/react/vercel-*` are copied unchanged from [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (`composition-patterns`, `react-best-practices`, `react-native-skills`, `react-view-transitions`). MIT License, as declared in each `SKILL.md`.
