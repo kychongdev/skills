@@ -13,9 +13,10 @@ My curated agent skills, installed with [`npx skills`](https://github.com/vercel
 | | `antislop` and its 6 modules (`antislop-code`, `-copywriting`, `-human`, `-layoutmobile`, `-pixel`, `-ui`) | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) |
 | `golang` | All 46 `golang-*` skills | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) |
 | `react` | `vercel-composition-patterns`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-react-view-transitions` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| | `no-use-effect` | [alejandrobailo/no-use-effect](https://github.com/alejandrobailo/no-use-effect) |
 | `vue` | All 8 skills | [vuejs-ai/skills](https://github.com/vuejs-ai/skills) |
 
-Skills from other repos are copied unchanged unless noted. All are MIT licensed; see each folder's `LICENSE` or the `license` field in `SKILL.md`.
+Skills from other repos are copied unchanged unless noted. All are MIT licensed (see each folder's `LICENSE` or the `license` field in `SKILL.md`), except `no-use-effect`, whose upstream has no license.
 
 ## Install
 

@@ -80,6 +80,14 @@
       "watch": [
         "skills"
       ]
+    },
+    {
+      "repo": "alejandrobailo/no-use-effect",
+      "ref": "main",
+      "commit": "78e057b3c6d04ceaf49e3062f30035945a181a6d",
+      "skills": {
+        ".": "skills/react/no-use-effect"
+      }
     }
   ]
 }
