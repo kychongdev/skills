@@ -1,0 +1,38 @@
+name: Sync upstream skills
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 01:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync skills from upstream
+        run: node scripts/sync.mjs
+        env:
+          SYNC_SUMMARY: ${{ runner.temp }}/sync-summary.md
+
+      - name: Open or update pull request
+        if: always()
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/upstream-skills
+          delete-branch: true
+          add-paths: |
+            skills/**
+            sources.json
+          commit-message: Sync skills from upstream
+          title: Sync skills from upstream
+          body-path: ${{ runner.temp }}/sync-summary.md

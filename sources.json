@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "license": {
+        "file": "LICENSE",
+        "into": "each"
+      },
+      "skills": {
+        "skills/productivity/handoff": "skills/global/handoff",
+        "skills/productivity/teach": "skills/global/teach",
+        "skills/productivity/to-questionnaire": "skills/global/to-questionnaire",
+        "skills/productivity/wait-what": "skills/global/wait-what",
+        "skills/productivity/writing-for-agents": "skills/global/writing-for-agents"
+      },
+      "merged": {
+        "skills/global/grill-me": "grill-me",
+        "skills/global/grill-with-docs": "grill-with-docs"
+      },
+      "watch": [
+        "skills/productivity"
+      ]
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "ref": "main",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "skills": {
+        "skills/composition-patterns": "skills/react/vercel-composition-patterns",
+        "skills/react-best-practices": "skills/react/vercel-react-best-practices",
+        "skills/react-native-skills": "skills/react/vercel-react-native-skills",
+        "skills/react-view-transitions": "skills/react/vercel-react-view-transitions"
+      }
+    },
+    {
+      "repo": "samber/cc-skills-golang",
+      "ref": "main",
+      "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+      "license": {
+        "file": "LICENSE",
+        "into": "folder"
+      },
+      "mirror": {
+        "from": "skills",
+        "to": "skills/golang"
+      }
+    },
+    {
+      "repo": "vuejs-ai/skills",
+      "ref": "main",
+      "commit": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78",
+      "license": {
+        "file": "LICENSE",
+        "into": "folder"
+      },
+      "mirror": {
+        "from": "skills",
+        "to": "skills/vue"
+      }
+    },
+    {
+      "repo": "miqdadbadjuber/anti-slop",
+      "ref": "main",
+      "commit": "aff9f88931fd0b168d4d350e6a94c17cd9682c7e",
+      "license": {
+        "file": "LICENSE",
+        "into": "each"
+      },
+      "skills": {
+        "skills/antislop": "skills/global/antislop",
+        "skills/antislop-code": "skills/global/antislop-code",
+        "skills/antislop-copywriting": "skills/global/antislop-copywriting",
+        "skills/antislop-human": "skills/global/antislop-human",
+        "skills/antislop-layoutmobile": "skills/global/antislop-layoutmobile",
+        "skills/antislop-pixel": "skills/global/antislop-pixel",
+        "skills/antislop-ui": "skills/global/antislop-ui"
+      },
+      "watch": [
+        "skills"
+      ]
+    }
+  ]
+}

@@ -40,3 +40,19 @@ npx skills add kychongdev/skills --skill golang-testing --skill golang-error-han
 ## Adding a skill
 
 Put it at `skills/<folder>/<name>/SKILL.md`. Skill names must be unique across the repo, since the CLI installs by name.
+
+For a skill from another repo, also add it to [`sources.json`](sources.json) so it stays in sync.
+
+## Keeping upstream skills in sync
+
+[`sources.json`](sources.json) lists every upstream repo, the commit last copied, and where each skill goes. To pull in upstream changes:
+
+```bash
+node scripts/sync.mjs                  # every source
+node scripts/sync.mjs vuejs-ai/skills  # one source
+git diff                               # review, then commit
+```
+
+The script replaces each tracked skill folder with the upstream copy (local edits to those folders are overwritten), rebuilds the merged `grill-me` and `grill-with-docs`, and lists new upstream skills in watched folders that are not tracked yet.
+
+A [weekly GitHub Action](.github/workflows/sync-upstream.yml) runs the same sync every Monday and opens a pull request when anything changed. Run it any time from the Actions tab.
