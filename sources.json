@@ -3,7 +3,7 @@
     {
       "repo": "mattpocock/skills",
       "ref": "main",
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
       "license": {
         "file": "LICENSE",
         "into": "each"
@@ -26,7 +26,7 @@
     {
       "repo": "vercel-labs/agent-skills",
       "ref": "main",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "skills": {
         "skills/composition-patterns": "skills/react/vercel-composition-patterns",
         "skills/react-best-practices": "skills/react/vercel-react-best-practices",
@@ -63,7 +63,7 @@
     {
       "repo": "miqdadbadjuber/anti-slop",
       "ref": "main",
-      "commit": "aff9f88931fd0b168d4d350e6a94c17cd9682c7e",
+      "commit": "823aa67efe896817bc6699769dd778f0dea04059",
       "license": {
         "file": "LICENSE",
         "into": "each"
