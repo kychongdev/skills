@@ -84,7 +84,7 @@
     {
       "repo": "miqdadbadjuber/anti-slop",
       "ref": "main",
-      "commit": "823aa67efe896817bc6699769dd778f0dea04059",
+      "commit": "815b7b8d112aa83cdf254ceeeb6574a9660286d3",
       "license": {
         "file": "LICENSE",
         "into": "each"
