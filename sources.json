@@ -3,12 +3,32 @@
     {
       "repo": "mattpocock/skills",
       "ref": "main",
-      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "license": {
         "file": "LICENSE",
         "into": "each"
       },
       "skills": {
+        "skills/engineering/ask-matt": "skills/global/ask-matt",
+        "skills/engineering/code-review": "skills/global/code-review",
+        "skills/engineering/codebase-design": "skills/global/codebase-design",
+        "skills/engineering/diagnosing-bugs": "skills/global/diagnosing-bugs",
+        "skills/engineering/domain-modeling": "skills/global/domain-modeling",
+        "skills/engineering/implement": "skills/global/implement",
+        "skills/engineering/implement-spec": "skills/global/implement-spec",
+        "skills/engineering/improve-codebase-architecture": "skills/global/improve-codebase-architecture",
+        "skills/engineering/pr": "skills/global/pr",
+        "skills/engineering/prototype": "skills/global/prototype",
+        "skills/engineering/research": "skills/global/research",
+        "skills/engineering/retro": "skills/global/retro",
+        "skills/engineering/setup-matt-pocock-skills": "skills/global/setup-matt-pocock-skills",
+        "skills/engineering/tdd": "skills/global/tdd",
+        "skills/engineering/to-spec": "skills/global/to-spec",
+        "skills/engineering/to-tickets": "skills/global/to-tickets",
+        "skills/engineering/triage": "skills/global/triage",
+        "skills/engineering/wayfinder": "skills/global/wayfinder",
+        "skills/engineering/wizard": "skills/global/wizard",
+        "skills/productivity/grilling": "skills/global/grilling",
         "skills/productivity/handoff": "skills/global/handoff",
         "skills/productivity/teach": "skills/global/teach",
         "skills/productivity/to-questionnaire": "skills/global/to-questionnaire",
@@ -20,6 +40,7 @@
         "skills/global/grill-with-docs": "grill-with-docs"
       },
       "watch": [
+        "skills/engineering",
         "skills/productivity"
       ]
     },

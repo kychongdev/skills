@@ -9,7 +9,8 @@ My curated agent skills, installed with [`npx skills`](https://github.com/vercel
 | `global` | `commit-messages` | Own |
 | | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills), with `grill-me` and `grilling` merged into one skill |
 | | `grill-with-docs` | [mattpocock/skills](https://github.com/mattpocock/skills), with `grill-with-docs`, `grilling` and `domain-modeling` merged into one skill |
-| | `handoff`, `teach`, `to-questionnaire`, `wait-what`, `writing-for-agents` | [mattpocock/skills](https://github.com/mattpocock/skills) (rest of `productivity`) |
+| | `handoff`, `teach`, `to-questionnaire`, `wait-what`, `writing-for-agents` | [mattpocock/skills](https://github.com/mattpocock/skills) (rest of `productivity`), plus `grilling` on its own, since engineering skills call it |
+| | `ask-matt`, `code-review`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `implement`, `implement-spec`, `improve-codebase-architecture`, `pr`, `prototype`, `research`, `retro`, `setup-matt-pocock-skills`, `tdd`, `to-spec`, `to-tickets`, `triage`, `wayfinder`, `wizard` | [mattpocock/skills](https://github.com/mattpocock/skills) (all of `engineering`; its `grill-with-docs` is the merged one above) |
 | | `antislop` and its 6 modules (`antislop-code`, `-copywriting`, `-human`, `-layoutmobile`, `-pixel`, `-ui`) | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) |
 | `golang` | All 46 `golang-*` skills | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) |
 | `react` | `vercel-composition-patterns`, `vercel-react-best-practices`, `vercel-react-native-skills`, `vercel-react-view-transitions` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
